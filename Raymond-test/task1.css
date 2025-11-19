@@ -1,0 +1,127 @@
+.custom-text-selection{
+    background-color:green;
+    color:white;
+}
+
+.styled-pharagraph {
+  font-size: 18px;
+  opacity: 50%; 
+}
+
+
+.styled-pharagraph::first-line {
+  color: purple;
+  font-weight: bold;
+}
+
+
+.styled-pharagraph::first-letter {
+  color: red;
+  font-style: italic;
+
+}
+
+
+p span {
+  color: blue;
+  font-weight: bold;
+}
+
+
+.heading-box h2 {
+  color: black;
+}
+.heading-box h3 {
+  color: red; 
+}
+
+
+.page-link {
+  position: relative;
+  display: inline-block;
+  margin: 20px 0;
+  text-decoration: none;
+  background: #2196f3;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+
+}
+
+
+
+
+.page-link:hover::before {
+  content: "Right choice";
+}
+
+
+.page-link:active::before {
+  content: "nice choice";
+}
+
+
+a {
+  color: white;
+}
+
+
+a:hover {
+  background: blue;
+}
+
+
+
+
+
+.image-row {
+  align-items: center;
+  margin: 40px 0;
+}
+
+.image-row img {
+  width: 150px;
+  height: 150px;
+  border: 3px solid black;
+  margin: 10px;
+  padding: 10px;
+  transition: 0.4s ;
+}
+
+
+.img-center:hover {
+  filter: brightness(1.5);
+}
+
+.img-left:active {
+  filter: invert(1);
+}
+
+
+.img-right:active {
+  transform: scale(1.3);
+}
+
+
+footer {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.signature {
+  font-weight: bold;
+  color: purple;
+  animation: cool 2s infinite;
+}
+
+@keyframes cool {
+from{
+    color:red;
+}
+to{
+    color:green;
+}
+}
+
+
